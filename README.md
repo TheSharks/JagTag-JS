@@ -1,5 +1,12 @@
 # JagTag-JS
 
+> [!WARNING]
+> JagTag-JS is deprecated. It gets no further releases, including security fixes.
+>
+> Use [TagScript](https://www.npmjs.com/package/@thesharks/tagscript) instead. TagScript keeps most JagTag syntax. See [JagTag-JS compatibility](https://github.com/TheSharks/WildBeast/tree/master/packages/tagscript#jagtag-js-compatibility) for the JagTag forms it still accepts and <https://wildbeast.guide/tagscript/overview/> for the full documentation.
+>
+> TagScript is ESM-only, requires Node.js 22 or newer, and renders asynchronously: `JagTagParser(text, args)` becomes `(await render(text, options)).output`.
+
 ![Codecov](https://img.shields.io/codecov/c/github/thesharks/jagtag-js.svg) ![License](https://img.shields.io/github/license/thesharks/jagtag-js.svg) 
 
 A JavaScript port of the [JagTag text parsing language](https://github.com/jagrosh/JagTag), originally written in Java by [@jagrosh](https://github.com/jagrosh).
