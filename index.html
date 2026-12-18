@@ -61,6 +61,12 @@
 				<a href="#jagtag-js" id="jagtag-js" style="color: inherit; text-decoration: none;">
 					<h1>JagTag-JS</h1>
 				</a>
+				<blockquote>
+					<p>[!WARNING]
+					JagTag-JS is deprecated. It gets no further releases, including security fixes.</p>
+					<p>Use <a href="https://www.npmjs.com/package/@thesharks/tagscript">TagScript</a> instead. TagScript keeps most JagTag syntax. See <a href="https://github.com/TheSharks/WildBeast/tree/master/packages/tagscript#jagtag-js-compatibility">JagTag-JS compatibility</a> for the JagTag forms it still accepts and <a href="https://wildbeast.guide/tagscript/overview/">https://wildbeast.guide/tagscript/overview/</a> for the full documentation.</p>
+					<p>TagScript is ESM-only, requires Node.js 22 or newer, and renders asynchronously: <code>JagTagParser(text, args)</code> becomes <code>(await render(text, options)).output</code>.</p>
+				</blockquote>
 				<p><img src="https://img.shields.io/codecov/c/github/thesharks/jagtag-js.svg" alt="Codecov"> <img src="https://img.shields.io/github/license/thesharks/jagtag-js.svg" alt="License"> </p>
 				<p>A JavaScript port of the <a href="https://github.com/jagrosh/JagTag">JagTag text parsing language</a>, originally written in Java by <a href="https://github.com/jagrosh">@jagrosh</a>.</p>
 				<p>This readme only covers technical information about JagTag-JS, for more comprehensive documentation about JagTag itself please see <a href="https://github.com/jagrosh/Spectra/wiki/JagTag">the Spectra wiki</a> and the <a href="https://github.com/jagrosh/JagTag">original JagTag repo</a></p>
